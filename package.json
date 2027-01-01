@@ -23,7 +23,7 @@
     "@stylistic/eslint-plugin": "^5.5.0",
     "@types/dockerode": "4.x",
     "@types/js-yaml": "4.x",
-    "@types/node": "24.x",
+    "@types/node": "26.x",
     "@types/nunjucks": "^3.2.6",
     "@types/source-map-support": "0.5.x",
     "@types/traverse": "0.6.x",
